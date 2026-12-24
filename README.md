@@ -41,7 +41,7 @@ Dependencies: none, the binary is static. What ctlptl drives is only
 suggested, so pick what you use:
 
 - a Docker daemon: `docker.io` (or Docker's `docker-ce`)
-- a cluster tool: `kind` (in the Debian and Ubuntu archives), `k3d` or
+- a cluster tool: `kind` (in Debian 13+ and Ubuntu 25.10+), `k3d` or
   `minikube` (both on [deb.griffo.io](https://deb.griffo.io)), or Docker
   Desktop
 - `kubectl`, which ctlptl calls to switch and delete kubeconfig contexts

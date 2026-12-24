@@ -17,7 +17,7 @@ kind, k3d, minikube or Docker Desktop, and can create a local image registry
 and connect it to the cluster.
 
 ctlptl needs a Docker daemon (`docker.io` or Docker's `docker-ce`) and one
-cluster tool: `kind` (in the Debian and Ubuntu archives), `k3d` or `minikube`
+cluster tool: `kind` (in Debian 13+ and Ubuntu 25.10+), `k3d` or `minikube`
 (both on deb.griffo.io). `kubectl` is used to switch and delete kubeconfig
 contexts.
 
