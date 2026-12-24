@@ -5,7 +5,6 @@
 
 <h1>
    <p align="center">
-     <a href="https://github.com/tilt-dev/ctlptl"><img src="https://github.com/dariogriffo/ctlptl-debian/blob/main/ctlptl-logo.svg" alt="ctlptl Logo" width="128" style="margin-right: 20px"></a>
      <a href="https://www.debian.org/"><img src="https://github.com/dariogriffo/ctlptl-debian/blob/main/debian-logo.png" alt="Debian Logo" width="104" style="margin-left: 20px"></a>
      <br>ctlptl for Debian
    </p>
