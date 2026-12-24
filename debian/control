@@ -1,0 +1,28 @@
+Source: ctlptl
+Section: admin
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Build-Depends: debhelper-compat (= 13), wget, ca-certificates
+Standards-Version: 4.6.2
+Homepage: https://github.com/tilt-dev/ctlptl
+Rules-Requires-Root: no
+
+Package: ctlptl
+Architecture: amd64 arm64
+Depends: ${misc:Depends}
+Suggests: docker.io | docker-ce, kind | k3d | minikube, kubectl, socat
+Description: manage local Kubernetes clusters declaratively
+ ctlptl (pronounced "cattle patrol") creates, configures and deletes local
+ Kubernetes development clusters from a YAML file, the way kubectl manages
+ resources: "ctlptl apply -f cluster.yaml", "ctlptl get clusters",
+ "ctlptl delete cluster kind-kind". It drives kind, k3d, minikube or
+ Docker Desktop, and can create a local image registry and wire it into the
+ cluster so images pushed there are pulled without a remote registry.
+ .
+ ctlptl talks to the Docker daemon and runs the cluster tool you choose:
+ install docker.io (or docker-ce) and one of kind, k3d or minikube
+ (k3d and minikube are available from deb.griffo.io). kubectl is used to
+ switch and clean up kubeconfig contexts.
+ .
+ ctlptl sends anonymized usage statistics to tilt-dev; turn this off with
+ "ctlptl analytics opt out".

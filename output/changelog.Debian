@@ -1,0 +1,10 @@
+ctlptl (FULL_VERSION) stable; urgency=low
+
+  ## v0.9.6 (2026-09-10)
+
+  - registry: only compare the environment variables the spec asks for.
+  - Kubernetes dependencies updated to 1.37.
+  - grpc bumped to 1.83.2.
+
+  The complete upstream release notes live at
+  https://github.com/tilt-dev/ctlptl/releases

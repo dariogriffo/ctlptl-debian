@@ -1,0 +1,21 @@
+# .deb Packages
+*.deb
+
+# Source packages
+*.dsc
+*.orig.tar.gz
+*.debian.tar.xz
+
+# Downloaded / extracted upstream release artifacts
+ctlptl.*.linux.*/
+ctlptl.*.linux.*.tar.gz
+checksums.txt
+ctlptl-[0-9]*/
+/completions/
+/usr/
+/DEBIAN/
+/t/
+.ctlptl_release_name
+
+.idea/*
+.DS_Store
